@@ -97,17 +97,6 @@ These statistics provided the necessary inputs for calculating safety stock requ
 
 Safety stock represents additional inventory maintained to help reduce the risk of stockouts caused by uncertainty in demand.
 
-The following formula was used:
-
-**SS = z<sub>α</sub> × σ<sub>D</sub> × √L**
-
-Where:
-
-- **SS** = Safety stock
-- **z<sub>α</sub>** = Z-score associated with the desired service level
-- **σ<sub>D</sub>** = Standard deviation of demand
-- **L** = Lead time
-
 Safety stock was calculated at three different service levels:
 
 - 75% service level
@@ -136,16 +125,6 @@ The following table compares the safety stock requirements of the two identified
 
 The results demonstrate that higher service levels require additional safety stock. They also show that safety stock requirements vary across products, depending on demand variability and lead time.
 
-## Additional Analysis: Empirical Quantiles
-
-As part of the optional side quest in Assignment 2, empirical quantiles were explored as an alternative approach to calculating safety stock.
-
-The traditional safety stock calculation assumes that demand follows a normal distribution. However, this assumption may not hold for every SKU.
-
-Empirical quantiles were calculated at the 75th, 90th, and 95th percentiles to estimate SKU-specific z-scores and calculate alternative safety stock quantities.
-
-This additional analysis provided an opportunity to explore how different statistical assumptions can influence inventory planning.
-
 ## Business Implications
 
 The findings from this project demonstrate how data analytics can support inventory management decisions.
@@ -154,9 +133,8 @@ Understanding demand variability, lead times, and service levels can help busine
 
 - Identify products that may require additional inventory.
 - Evaluate inventory requirements at different service levels.
-- Reduce the potential risk of stockouts.
-- Balance product availability with inventory holding costs.
-- Support more informed inventory planning decisions.
+- Reduce the potential risk of running out of inventory.
+- Finding a balance between product availability and inventory costs.
 
 ## Limitations
 
@@ -164,10 +142,8 @@ Although this analysis provides useful insights, several limitations should be c
 
 - Historical order quantity is used as a proxy for demand.
 - The traditional safety stock formula assumes normally distributed demand.
-- The Unknown SKU category is included in the Assignment 2 analysis but does not represent an individually identified product.
 - Safety stock values were converted to integers through truncation. In practice, rounding up may be more appropriate.
 - The empirical quantile approach is exploratory and has not been validated against actual lead-time demand.
-- Inventory holding costs and actual stockout costs were not evaluated.
 
 ## Tools and Technologies
 
@@ -220,13 +196,11 @@ To reproduce the analysis locally:
 
 ## Conclusion
 
-Through these assignments, I developed a stronger understanding of how Python can be used to transform raw business data into meaningful information.
+Through these assignments, I developed a better understanding of how Python can be used to transform raw business data into meaningful information.
 
-Assignment 1 established the foundation for the analysis by focusing on data cleaning, preparation, and exploration. Assignment 2 expanded on this foundation by applying statistical methods to estimate safety stock requirements.
+Assignment 1 established the foundation for the analysis by focusing on data cleaning, preparation, and exploration. Assignment 2 expanded on this foundation by applying statistical methods to estimate safety stock requirements. Combining these assignments demonstrates the importance of data quality, statistical analysis, and business knowledge when developing analytical solutions to inventory management problems.
 
-Combining these assignments demonstrates the importance of data quality, statistical analysis, and business knowledge when developing analytical solutions to inventory management problems.
-
-This project also highlights my ability to incorporate feedback, improve existing analyses, and communicate analytical findings through reproducible code and documentation.
+This project also helped me incorporate feedback, improve existing analysis, and communicate analytical findings through coding.
 
 ## References
 
